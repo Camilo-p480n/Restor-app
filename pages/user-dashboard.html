@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>User Dashboard</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="../js/guard.js"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<header class="bg-white p-4 shadow flex justify-between">
+<h1 class="text-green-500 font-bold">RestorApp</h1>
+<nav class="space-x-6">
+    <a  href="menu.html" class="text-green-600">Menu</a>
+<button id="logout" class="bg-red-500 text-white px-3 py-1 rounded">Logout</button>
+</nav>
+
+</header>
+
+<div class="max-w-6xl mx-auto p-6 grid lg:grid-cols-3 gap-6">
+
+<div class="lg:col-span-2 space-y-4">
+
+<h2 class="font-bold text-xl">Recent Orders</h2>
+
+
+</div>
+
+<div class="bg-white rounded-xl p-6 text-center">
+
+<img class="w-20 mx-auto rounded-full mb-3" src="https://i.pravatar.cc/100">
+
+<h3 class="font-semibold">User</h3>
+<p class="text-gray-400 text-sm">user@email.com</p>
+
+<div class="grid grid-cols-2 gap-4 mt-4">
+
+<div class="bg-gray-100 rounded-lg p-3">
+<p class="text-sm">Orders</p>
+<p class="font-bold ordersCount">0</p>
+</div>
+
+<div class="bg-gray-100 rounded-lg p-3">
+<p class="text-sm">Points</p>
+<p class="font-bold text-green-500">0</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+<script src="../js/api.js"></script>
+<script src="../js/user.js"></script>
+<script src="../js/dashboard.js"></script>
+<script>
+if(session.role !== "user"){
+  window.location.href = "/pages/admin.html";
+}
+</script>
+
+
+</html>

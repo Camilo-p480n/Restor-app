@@ -1,0 +1,192 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "admin",
+      "email": "admin@test.com",
+      "password": "1234",
+      "role": "admin"
+    },
+    {
+      "id": "7d39",
+      "name": "andres camilo pabon",
+      "email": "user@test.com",
+      "password": "1234",
+      "role": "user"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Burger",
+      "price": 12000
+    },
+    {
+      "id": "c1a0",
+      "name": "perro",
+      "price": 5000
+    },
+    {
+      "id": "a51c",
+      "name": "perro especial",
+      "price": 10000
+    }
+  ],
+  "orders": [
+    {
+      "id": "99ac",
+      "userId": "7d39",
+      "products": [
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": "12000"
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": "12000"
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": "12000"
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": "12000"
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": "12000"
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": "12000"
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": "12000"
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": "12000"
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": "12000"
+        }
+      ],
+      "total": 108000,
+      "status": "cancelled",
+      "date": "2026-01-30T16:13:27.507Z"
+    },
+    {
+      "id": "af01",
+      "userId": "7d39",
+      "products": [
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": 12000
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": 12000
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": 12000
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": 12000
+        }
+      ],
+      "total": 48000,
+      "status": "preparing",
+      "createdAt": "2026-01-30T16:14:59.000Z"
+    },
+    {
+      "id": "7fcc",
+      "userId": "7d39",
+      "products": [
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": 12000
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": 12000
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": 12000
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": 12000
+        }
+      ],
+      "total": 48000,
+      "status": "delivered",
+      "createdAt": "2026-01-30T16:19:25.464Z"
+    },
+    {
+      "id": "afbe",
+      "userId": "7d39",
+      "products": [
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": 12000
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": 12000
+        }
+      ],
+      "total": 24000,
+      "status": "pending",
+      "createdAt": "2026-01-30T16:24:50.176Z"
+    },
+    {
+      "id": "39b1",
+      "userId": "7d39",
+      "products": [
+        {
+          "id": "a51c",
+          "name": "perro especial",
+          "price": 10000
+        },
+        {
+          "id": "c1a0",
+          "name": "perro",
+          "price": 5000
+        },
+        {
+          "id": "1",
+          "name": "Burger",
+          "price": 12000
+        }
+      ],
+      "total": 27000,
+      "status": "delivered",
+      "createdAt": "2026-01-30T16:55:57.795Z"
+    }
+  ]
+}

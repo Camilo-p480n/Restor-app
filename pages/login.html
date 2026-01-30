@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login | RestorApp</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+<div class="bg-white w-full max-w-md rounded-2xl shadow-xl p-8">
+
+<!-- LOGO -->
+<div class="flex justify-center mb-4">
+<div class="bg-green-100 p-3 rounded-full text-green-600 text-xl">
+🍴
+</div>
+</div>
+
+<h2 class="text-center text-2xl font-bold">RestorApp</h2>
+<p class="text-center text-gray-500 mb-6">Login to your account</p>
+
+<form id="loginForm" class="space-y-4">
+
+<!-- EMAIL -->
+<div>
+<label class="text-sm">Email Address</label>
+<input
+id="email"
+type="email"
+required
+class="w-full border rounded-lg px-4 py-2 mt-1 focus:outline-none focus:ring-2 focus:ring-green-400"
+placeholder="name@example.com"
+/>
+</div>
+
+<!-- PASSWORD -->
+<div>
+<label class="text-sm">Password</label>
+<input
+id="password"
+type="password"
+required
+class="w-full border rounded-lg px-4 py-2 mt-1 focus:outline-none focus:ring-2 focus:ring-green-400"
+/>
+</div>
+
+<button
+type="submit"
+class="w-full bg-green-500 hover:bg-green-600 text-white py-2 rounded-lg transition"
+>
+Sign In
+</button>
+
+</form>
+
+<p class="text-center text-sm mt-4">
+Don't have an account?
+<a href="./register.html" class="text-green-600 font-medium">Sign up</a>
+</p>
+
+<p class="text-center text-xs text-gray-400 mt-6">
+RestorApp Academic Simulation
+</p>
+
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/auth.js"></script>
+
+</body>
+</html>
